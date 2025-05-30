@@ -2,6 +2,9 @@
 
 # n8n-nodes-websockets-lite
 
+## credentials
+- WebsocketsApi
+
 ## nodes
 - WebsocketsNode
 - WebsocketsSendNode
