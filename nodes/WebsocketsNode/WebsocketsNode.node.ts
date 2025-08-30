@@ -147,7 +147,12 @@ export class WebsocketsNode implements INodeType {
 		);
 
 		// add headers from credentials
-		const credentials = await this.getCredentials('websocketsApi');
+		let credentials = null;
+		try {
+			credentials = await this.getCredentials('websocketsApi');
+		} catch (error) {
+			credentials = null;
+		}
 		// if (this.getMode() === 'manual') console.log(JSON.stringify(credentials));
 		if (credentials) {
 			//credentials have object { "cookie": "cookie" }
